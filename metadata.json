@@ -1,0 +1,6 @@
+{
+  "name": "Money Forest",
+  "description": "An Algerian digital products marketplace allowing creators to sell books, code, designs, and courses, with Chargily Pay integration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
